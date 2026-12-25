@@ -1,6 +1,7 @@
 # Syed Shehzad Qamar
 
 **Projects Lead Head, Business Development / Product Development at Thal Engineering**
+
 Karachi, Pakistan
 
 I lead the development of monitoring and control products for power distribution networks, from the first circuit to type testing, factory acceptance and production. I have 14 years of experience across power systems, embedded hardware and industrial automation, and I work directly with utilities, test laboratories, vendors and production teams.
@@ -26,6 +27,18 @@ A 3G/GSM control panel that operates a medium-voltage load break switch remotely
 ### In-house PCB development
 - Set up schematic-to-assembly PCB development within the team, in place of outsourced boards
 - Trained engineers in two teams on the process
+
+## 2026 work
+
+| Area | What was done |
+|---|---|
+| Schematics and PCB | RS-485 and GSM controller boards designed in KiCad; surge protection improved after laboratory testing |
+| Firmware and integration | Relay control with anti-pumping logic; Modbus RTU register mapping for energy meters |
+| Control panels | Wiring diagrams, cable schedules, panel layouts and enclosure drawings |
+| Type testing | Three sensor and controller versions taken through EMC, environmental and ingress protection tests |
+| Test facilities | In-house water spray rig for IP54 enclosure testing |
+| Documentation | Test procedures, compliance matrices, technical data schedules and narrated test videos |
+| Production | Bills of material, production schedules and quality check sheets for batch manufacture |
 
 ## Technical skills
 
